@@ -2,7 +2,7 @@
 
 Jeu d'horreur à anomalies, dans une réunion visio. Si tout est normal, tu restes. Si quelque chose cloche, tu cliques sur « Quitter ».
 
-**v0.6.0** — deux nouveaux modes en ligne : **Traître** (un joueur sabote la réunion en secret, démasquez-le) et **Entité nomade** (l'entité saute d'un joueur à l'autre, prévenez-le à temps).
+**v0.6.1** — vrai regard « FPS » à la souris (sensibilité, axe Y et touche pour raccrocher réglables dans Options). Depuis la v0.6.0 : deux modes en ligne, **Traître** (un joueur sabote la réunion en secret, démasquez-le) et **Entité nomade** (l'entité saute d'un joueur à l'autre, prévenez-le à temps).
 
 ## Télécharger
 
@@ -11,7 +11,7 @@ La dernière version se trouve dans les [releases](https://github.com/Flanix7/en
 - **Windows** : [EN_VISIO_Windows.zip](https://github.com/Flanix7/en-visio/releases/latest/download/EN_VISIO_Windows.zip) — dézippe le fichier dans un **nouveau dossier**, puis lance l'exécutable (garde le `.pck` et les `.dll` à côté).
 - **Android** : [EN_VISIO_Android.apk](https://github.com/Flanix7/en-visio/releases/latest/download/EN_VISIO_Android.apk) — installe le fichier à la main (autorise l'installation depuis cette source, ce n'est pas encore sur le Play Store).
 
-À partir de la v0.4.0, le jeu Windows peut se mettre à jour tout seul au lancement (il télécharge uniquement le contenu du jeu). La v0.6.0 reste compatible avec l'exécutable v0.4.0. Sur Android, le jeu affiche une alerte si une nouvelle version existe ; installe alors le nouvel APK.
+À partir de la v0.4.0, le jeu Windows peut se mettre à jour tout seul au lancement (il télécharge uniquement le contenu du jeu). La v0.6.1 reste compatible avec l'exécutable v0.4.0. Sur Android, le jeu affiche une alerte si une nouvelle version existe ; installe alors le nouvel APK.
 
 ## Le jeu
 
